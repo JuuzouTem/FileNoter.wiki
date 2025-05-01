@@ -27,7 +27,7 @@ This method involves manually placing the program files and editing Windows Regi
 
 ### 2.A: Manual Setup using the Executable (`FileNoter.exe`)
 
-1.  **Download:** Obtain `FileNoter.exe` and the necessary `.reg` files (e.g., `add_note.reg`, `view_note.reg`) from the project source or a release package.
+1.  **Download:** Obtain `FileNoter.exe` and the necessary `.reg` files (e.g., `add_note.reg`, `view_note.reg`, `add_note_folder.reg`, `view_note_folder.reg`) from the project source or a release package.
 2.  **Place Executable:** Move `FileNoter.exe` to a stable, permanent location on your computer (e.g., `C:\Program Files\FileNoter\`). Do not place it somewhere temporary like your Downloads folder.
 3.  **Edit Registry Files:**
     *   Open **each** `.reg` file with a text editor (like Notepad).

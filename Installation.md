@@ -9,7 +9,7 @@ You can install File Noter using either the provided installer (recommended for 
 This is the simplest method using the setup wizard.
 
 1.  **Download:** Go to the [Latest Release page](https://github.com/JuuzouTem/FileNoter/releases/latest) and download the `.rar` archive (e.g., `FileNoter_v1.0.2_setup.zip`).
-2.  **Extract:** Extract the contents of the downloaded `.rar` file using an archive manager like WinRAR, 7-Zip, or the Windows built-in extractor. You will find `setup.exe` inside.
+2.  **Extract:** Extract the contents of the downloaded `.zip` file using an archive manager like WinRAR, 7-Zip, or the Windows built-in extractor. You will find `setup.exe` inside.
 3.  **Run Setup:** Double-click the extracted `setup.exe` file.
 4.  **Administrator Privileges:** When prompted by User Account Control (UAC), click **Yes** to allow the application to make changes. This is necessary for context menu integration.
 5.  **Follow Wizard:**

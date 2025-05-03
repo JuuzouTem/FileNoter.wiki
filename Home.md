@@ -10,5 +10,5 @@ This wiki provides information on features, installation, and usage.
 *   [Features](https://github.com/JuuzouTem/FileNoter/wiki/Features)
 *   [Installation](https://github.com/JuuzouTem/FileNoter/wiki/Installation)
 *   [Usage](https://github.com/JuuzouTem/FileNoter/wiki/Usage)
-*   [Latest Release (v1.0.2)](https://github.com/JuuzouTem/FileNoter/releases/tag/v1.0.2)
+*   [Latest Release (v2.0.0)](https://github.com/JuuzouTem/FileNoter/releases/tag/v2)
 *   [Report an Issue](https://github.com/JuuzouTem/FileNoter/issues)
